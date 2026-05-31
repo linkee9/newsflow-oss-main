@@ -4,7 +4,7 @@ uvicorn[standard]>=0.30.0
 python-multipart>=0.0.9
 
 # Database（PostgreSQL via Neon + SQLite 本地开发兼容）
-sqlalchemy[asyncio]>=2.0.30
+sqlalchemy[asyncio]>=2.0.50
 asyncpg>=0.30.0
 aiosqlite>=0.20.0
 
