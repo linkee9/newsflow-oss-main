@@ -17,7 +17,7 @@
     "axios": "^1.7.9",
     "antd": "^5.22.0",
     "@ant-design/icons": "^5.5.2",
-    "dayjs": "^1.11.13"
+    "dayjs": "^1.11.21"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",
